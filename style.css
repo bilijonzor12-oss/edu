@@ -1,0 +1,564 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #16162a;
+    background-color: #fbfaf7;
+}
+
+a {
+    color: #2f45e0;
+    text-decoration: none;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container.small {
+    max-width: 850px;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.section-text {
+    color: #5b5b70;
+    margin-bottom: 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.btn-dark {
+    background-color: #16162a;
+    color: white;
+}
+
+.btn-dark:hover {
+    background-color: #2f45e0;
+}
+
+.btn-blue {
+    background-color: #2f45e0;
+    color: white;
+}
+
+.btn-blue:hover {
+    background-color: #1d2fb0;
+}
+
+.btn-border {
+    border-color: #16162a;
+    color: #16162a;
+}
+
+.btn-border:hover {
+    background-color: #16162a;
+    color: white;
+}
+
+.btn-yellow {
+    background-color: #ffcf3f;
+    color: #16162a;
+    font-size: 17px;
+}
+
+.btn-yellow:hover {
+    background-color: #ffc107;
+}
+
+.header {
+    padding: 20px 0;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #16162a;
+}
+
+.menu a {
+    color: #16162a;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #2f45e0;
+}
+
+.hero-inner {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-text {
+    width: 55%;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #ffcf3f;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 19px;
+    color: #4a4a60;
+    margin-bottom: 30px;
+}
+
+.hero-buttons .btn {
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.hero-info {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.hero-info p {
+    font-size: 15px;
+    margin: 0;
+}
+
+.hero-image {
+    width: 45%;
+    height: 450px;
+    background-color: #2f45e0;
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(47, 69, 224, 0.3);
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    width: calc(33.33% - 14px);
+    background-color: white;
+    border: 1px solid #e7e4dc;
+    border-radius: 24px;
+    padding: 28px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.blue {
+    background-color: #e9ecff;
+}
+
+.yellow {
+    background-color: #fff3cc;
+}
+
+.card-age {
+    font-size: 14px;
+    color: #5b5b70;
+    font-weight: bold;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #5b5b70;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 15px;
+    border-top: 1px solid #efece5;
+    font-size: 15px;
+}
+
+.card-bottom a {
+    font-weight: bold;
+}
+
+.how {
+    background-color: #16162a;
+    color: white;
+}
+
+.how h2 {
+    margin-bottom: 40px;
+}
+
+.steps {
+    display: flex;
+    gap: 20px;
+}
+
+.step {
+    width: 25%;
+    background-color: #23233d;
+    padding: 26px;
+    border-radius: 24px;
+    transition: 0.3s;
+}
+
+.step:hover {
+    background-color: #2f45e0;
+}
+
+.step-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #ffcf3f;
+    color: #16162a;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.step h3 {
+    margin-bottom: 10px;
+}
+
+.step p {
+    color: #c9c9da;
+    font-size: 16px;
+}
+
+.teacher-list {
+    display: flex;
+    gap: 20px;
+}
+
+.teacher {
+    width: 25%;
+}
+
+.teacher-photo {
+    background-image: url(images\ \(24\).jpg);
+    background-size: cover;
+    height: 320px;
+    background-color: #e9ecff;
+    border-radius: 24px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.teacher:hover .teacher-photo {
+    transform: scale(1.03);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.teacher p {
+    color: #5b5b70;
+}
+
+.prices {
+    background-color: #f1efe8;
+}
+
+.prices h2 {
+    margin-bottom: 40px;
+}
+
+.price-list {
+    display: flex;
+    gap: 20px;
+}
+
+.price-card {
+    width: 33.33%;
+    background-color: white;
+    padding: 32px;
+    border-radius: 28px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.price-card.popular {
+    background-color: #ffcf3f;
+}
+
+.popular-label {
+    display: inline-block;
+    background-color: #16162a;
+    color: #ffcf3f;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.price-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.price span {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.price-card ul {
+    padding-left: 20px;
+    margin: 15px 0 25px;
+}
+
+.price-card .btn {
+    display: block;
+    text-align: center;
+}
+
+.faq h2 {
+    margin-bottom: 30px;
+}
+
+details {
+    border-bottom: 1px solid #e0ddd4;
+    padding: 20px 0;
+}
+
+summary {
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+summary:hover {
+    color: #2f45e0;
+}
+
+details p {
+    color: #5b5b70;
+    margin-top: 10px;
+}
+
+.signup {
+    padding-top: 0;
+}
+
+.signup-box {
+    display: flex;
+    gap: 40px;
+    background-color: #2f45e0;
+    color: white;
+    padding: 50px;
+    border-radius: 32px;
+}
+
+.signup-text {
+    width: 50%;
+}
+
+.signup-text p {
+    color: #dfe3ff;
+    margin-bottom: 10px;
+}
+
+.signup-text b {
+    color: white;
+}
+
+.form {
+    width: 50%;
+    background-color: white;
+    color: #16162a;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.form label {
+    display: block;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.form input,
+.form select {
+    width: 100%;
+    padding: 13px 16px;
+    font-size: 16px;
+    border: 2px solid #d6d3ca;
+    border-radius: 14px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.form input:focus,
+.form select:focus {
+    border-color: #2f45e0;
+    outline: none;
+}
+
+.form .btn {
+    width: 100%;
+}
+
+.footer {
+    padding: 30px 0;
+    border-top: 1px solid #e7e4dc;
+    color: #5b5b70;
+    font-size: 15px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer a {
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    h2 {
+        font-size: 30px;
+    }
+
+    .header-inner,
+    .hero-inner,
+    .steps,
+    .teacher-list,
+    .price-list,
+    .signup-box,
+    .footer-inner {
+        flex-direction: column;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-text,
+    .hero-image,
+    .card,
+    .step,
+    .teacher,
+    .price-card,
+    .signup-text,
+    .form {
+        width: 100%;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+
+    .hero-info {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .signup-box {
+        padding: 30px 20px;
+    }
+}
